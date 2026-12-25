@@ -117,14 +117,48 @@ Settings: `C` controls regularisation (lower is stronger). Risk cut-offs label b
 
 ## Run it locally
 
-1. Place `lending_club.duckdb` beside `app.py`. The data is not in this repository. It comes from the LendingClub dataset on Kaggle.  
-2. Install and start:
+## Run it locally
 
-```sh
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/nayeeemx/CreditRIskDashboard.git
+cd CreditRIskDashboard
+```
+
+### 2. Download the database
+
+The prebuilt DuckDB database (containing all the project's tables) is hosted separately under [GitHub Releases](https://github.com/nayeeemx/CreditRIskDashboard/releases/tag/v1.0.0).
+
+Run the setup script to download it automatically:
+
+```bash
+python3 setup.py
+```
+
+This downloads `lending_club.duckdb` into the project directory, alongside `app.py`.
+
+### 3. Create a virtual environment and install dependencies
+
+```bash
 python3 -m venv venv
+
+# macOS / Linux
 source venv/bin/activate
+
+# Windows PowerShell
+# venv\Scripts\Activate.ps1
+
 python -m pip install -r requirements.txt
-python -m streamlit run app.py
+```
+
+### 4. Launch the application
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your browser.
 ```
 
 ## Limitations
