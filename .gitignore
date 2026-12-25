@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+outputs/
+python_testing.py
+lending_club.duckdb
+*.wal
