@@ -117,8 +117,6 @@ Settings: `C` controls regularisation (lower is stronger). Risk cut-offs label b
 
 ## Run it locally
 
-## Run it locally
-
 ### 1. Clone the repository
 
 ```bash
